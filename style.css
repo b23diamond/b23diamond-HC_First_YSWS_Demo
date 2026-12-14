@@ -2,13 +2,9 @@ body{
     background: rgb(0, 0, 73);
     font-family: 'Verdana';
     font-size:20px;
-    color: rgb(27, 221, 255);
-    
-    
+    color: rgb(27, 221, 255);  
 }
 
 .centered_text{
     text-align:center;
-    
 }
-
